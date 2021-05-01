@@ -5,7 +5,7 @@
 
 ### 목차
 
-#### 0. [Home](https://github.com/21800430/team-mini_project.wiki.git)
+#### 0. [Home](https://github.com/21800430/team-mini_project/wiki)
 
 #### 1. [주제]()
 
