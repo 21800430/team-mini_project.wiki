@@ -1,0 +1,9 @@
+## searchName<br>
+## searchCost<br>
+## searchGenre<br>
+## searchWriter<br>
+## searchPublisher<br>
+## searchStar<br>
+## searchMany<br>
+## loadFile<br>
+## saveFile<br>
